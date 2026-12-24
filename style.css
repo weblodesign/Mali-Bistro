@@ -497,21 +497,33 @@ a {
   content: '';
   position: absolute;
   inset: 0;
+  z-index: 1;
+  pointer-events: none;
   background: linear-gradient(180deg, transparent 45%, rgba(15, 11, 9, 0.88));
 }
 
 .capsule__play {
   position: absolute;
-  inset: 50% auto auto 50%;
+  top: 50%;
+  left: 50%;
   transform: translate(-50%, -50%);
-  z-index: 2;
+  z-index: 3;
   width: 60px;
   height: 60px;
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: rgba(15, 11, 9, 0.72);
-  border: 1px solid rgba(246, 239, 230, 0.42);
+  flex-shrink: 0;
+  color: var(--ink);
+  background: rgba(15, 11, 9, 0.78);
+  border: 1px solid rgba(246, 239, 230, 0.45);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+
+.capsule__play svg {
+  width: 20px;
+  height: 20px;
+  margin-left: 2px;
 }
 
 .capsule__label {
