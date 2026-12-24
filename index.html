@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restoran Mali Bistro – Jagodina | DEMO</title>
+  <meta name="description" content="Demo početna stranica za Restoran Mali Bistro u Jagodini (Milana Mijalkovića 23)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__dot" aria-hidden="true"></span>
+        <span class="logo__name">Mali Bistro</span>
+        <span class="demo-tag">DEMO</span>
+      </a>
+
+      <div class="topbar__right">
+        <nav class="nav" id="nav" aria-label="Glavna navigacija">
+          <a href="index.html" class="nav__link is-active" aria-current="page" data-i18n="nav_home">Početna</a>
+          <a href="meni.html" class="nav__link js-demo-link" data-page-key="menu" data-i18n="nav_menu">Meni</a>
+          <a href="galerija.html" class="nav__link js-demo-link" data-page-key="gallery" data-i18n="nav_gallery">Galerija</a>
+          <a href="o-nama.html" class="nav__link js-demo-link" data-page-key="about" data-i18n="nav_about">O nama</a>
+          <a href="kontakt.html" class="nav__link js-demo-link" data-page-key="contact" data-i18n="nav_contact">Kontakt</a>
+        </nav>
+
+        <div class="lang" role="group" aria-label="Izbor jezika">
+          <button type="button" class="lang__btn is-active" data-lang="sr" aria-pressed="true">SR</button>
+          <button type="button" class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="burger" id="burger" aria-label="Otvori meni" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-arch">
+      <div class="wrap hero-arch__grid">
+        <div class="hero-arch__copy">
+          <p class="kicker" data-i18n="hero_kicker">Jagodina · Milana Mijalkovića 23</p>
+          <h1 class="hero-arch__title" data-i18n="hero_title">Gde jutro miriše na <em>karamelu i espreso</em></h1>
+          <p class="hero-arch__lead" data-i18n="hero_lead">
+            Mali gradski bistro sa toplim enterijerom, sezonskim tanjirima i opuštenim ritmom od prvog gutljaja.
+          </p>
+          <div class="hero-arch__cta">
+            <a href="meni.html" class="pill-btn pill-btn--accent js-demo-link" data-page-key="menu" data-i18n="cta_menu">Pogledaj meni</a>
+            <a href="https://www.instagram.com/restoranmalibistro/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn--ghost">@restoranmalibistro</a>
+          </div>
+        </div>
+
+        <div class="hero-arch__visual">
+          <div class="arch-frame arch-frame--video">
+            <video
+              class="arch-frame__video"
+              id="heroVideo"
+              autoplay
+              muted
+              loop
+              playsinline
+              poster="slike/salata.webp"
+            >
+              <source src="https://videos.pexels.com/video-files/3298572/3298572-uhd_2560_1440_25fps.mp4" type="video/mp4" />
+            </video>
+            <div class="arch-badge glass">
+              <span class="arch-badge__dot" aria-hidden="true"></span>
+              <span data-i18n="hero_badge">08:00 – 23:00 · Svakog dana</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band">
+      <div class="wrap split-sticky">
+        <div class="split-sticky__aside">
+          <span class="kicker" data-i18n="about_kicker">01 / O nama</span>
+          <h2 class="heading-serif" data-i18n="about_title">Kafe-bar koji ne žuri</h2>
+          <p class="body-copy" data-i18n="about_text">
+            Mali Bistro je zamišljen kao produžetak dnevnog boravka – mesto za brzu jutarnju kafu, lagani ručak ili večernje ćaskanje uz čašu vina.
+          </p>
+          <a href="o-nama.html" class="text-link js-demo-link" data-page-key="about" data-i18n="about_link">Više o priči →</a>
+        </div>
+
+        <div class="split-sticky__media">
+          <figure class="angled-shot">
+            <img
+              src="slike/sank.webp"
+              alt="Enterijer restorana sa toplim osvetljenjem"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="angled-shot angled-shot--offset">
+            <img
+              src="slike/ispred.webp"
+              alt="Šank i rasveta u modernom kafiću"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band section-band--tinted">
+      <div class="wrap">
+        <div class="band-head">
+          <div>
+            <span class="kicker" data-i18n="menu_kicker">02 / Izdvojeno iz menija</span>
+            <h2 class="heading-serif" data-i18n="menu_title">Selekcija dana</h2>
+          </div>
+          <div class="band-head__actions">
+            <div class="carousel-arrows" aria-label="Premotavanje menija">
+              <button type="button" class="arrow-btn" data-target="menuStrip" data-dir="-1" aria-label="Prethodna stavka">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M15 18l-6-6 6-6" />
+                </svg>
+              </button>
+              <button type="button" class="arrow-btn" data-target="menuStrip" data-dir="1" aria-label="Sledeća stavka">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M9 18l6-6-6-6" />
+                </svg>
+              </button>
+            </div>
+            <a href="meni.html" class="pill-btn pill-btn--ghost js-demo-link" data-page-key="menu" data-i18n="menu_cta">Ceo meni</a>
+          </div>
+        </div>
+
+        <div class="filmstrip" id="menuStrip" role="list">
+          <article class="strip-item glass" role="listitem">
+            <span class="strip-item__num">01</span>
+            <div class="strip-item__thumb">
+              <img src="slike/kafa.webp" alt="Specialty kafa i latte" loading="lazy" />
+            </div>
+            <div class="strip-item__info">
+              <h3 data-i18n="item1_title">Specialty Kafa &amp; Latte</h3>
+              <p data-i18n="item1_desc">Baršunasta pena i pun aromatični profil.</p>
+            </div>
+          </article>
+
+          <article class="strip-item glass" role="listitem">
+            <span class="strip-item__num">02</span>
+            <div class="strip-item__thumb">
+              <img src="slike/dorucak.webp" alt="Bistro doručak sa avokadom i jajima" loading="lazy" />
+            </div>
+            <div class="strip-item__info">
+              <h3 data-i18n="item2_title">Avokado &amp; Jaja na tostu</h3>
+              <p data-i18n="item2_desc">Hrskavi hleb, kremasti avokado i začinsko bilje.</p>
+            </div>
+          </article>
+
+          <article class="strip-item glass" role="listitem">
+            <span class="strip-item__num">03</span>
+            <div class="strip-item__thumb">
+              <img src="slike/salata.webp" alt="Obrok salata" loading="lazy" />
+            </div>
+            <div class="strip-item__info">
+              <h3 data-i18n="item3_title">Bistro Bowl</h3>
+              <p data-i18n="item3_desc">Sveže povrće i domaći dresing u jednoj činiji.</p>
+            </div>
+          </article>
+
+          <article class="strip-item glass" role="listitem">
+            <span class="strip-item__num">04</span>
+            <div class="strip-item__thumb">
+              <img src="slike/cokoladni kolac.webp" alt="Čokoladni desert" loading="lazy" />
+            </div>
+            <div class="strip-item__info">
+              <h3 data-i18n="item4_title">Čokoladni Zalogaj</h3>
+              <p data-i18n="item4_desc">Intenzivan kakao završetak uz popodnevnu kafu.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band">
+      <div class="wrap">
+        <div class="band-head">
+          <div>
+            <span class="kicker" data-i18n="reels_kicker">03 / Reels</span>
+            <h2 class="heading-serif" data-i18n="reels_title">@restoranmalibistro u pokretu</h2>
+          </div>
+          <a href="https://www.instagram.com/restoranmalibistro/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn--accent" data-i18n="reels_cta">Instagram profil</a>
+        </div>
+
+        <div class="capsule-reels capsule-reels--large">
+          <a href="https://www.instagram.com/restoranmalibistro/" target="_blank" rel="noopener noreferrer" class="capsule">
+            <img src="slike/kafa.webp" alt="Reel 1 – Kafa" loading="lazy" />
+            <span class="capsule__play" aria-hidden="true">▶</span>
+            <span class="capsule__label" data-i18n="reel_1">Jutarnja kafa</span>
+          </a>
+          <a href="https://www.instagram.com/restoranmalibistro/" target="_blank" rel="noopener noreferrer" class="capsule">
+            <img src="slike/dorucak.webp" alt="Reel 2 – Doručak" loading="lazy" />
+            <span class="capsule__play" aria-hidden="true">▶</span>
+            <span class="capsule__label" data-i18n="reel_2">Doručak uživo</span>
+          </a>
+          <a href="https://www.instagram.com/restoranmalibistro/" target="_blank" rel="noopener noreferrer" class="capsule">
+            <img src="slike/ispred.webp" alt="Reel 3 – Veče" loading="lazy" />
+            <span class="capsule__play" aria-hidden="true">▶</span>
+            <span class="capsule__label" data-i18n="reel_3">Večernji kutak</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band">
+      <div class="wrap contact-strip glass">
+        <div>
+          <span class="kicker" data-i18n="contact_kicker">Kontakt</span>
+          <h2 class="heading-serif" data-i18n="contact_title">Milana Mijalkovića 23, Jagodina</h2>
+          <p class="body-copy" data-i18n="contact_hours">Okvirno radno vreme: svakog dana 08:00 – 23:00.</p>
+        </div>
+        <div class="contact-strip__actions">
+          <a href="https://www.instagram.com/restoranmalibistro/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn--ghost">@restoranmalibistro</a>
+          <a href="kontakt.html" class="pill-btn pill-btn--accent js-demo-link" data-page-key="contact" data-i18n="contact_cta">Kontakt strana</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-bar">
+    <div class="wrap footer-bar__inner">
+      <span><strong>Mali Bistro</strong> · <span data-i18n="footer_demo">Demo prikaz – prikazana je samo početna stranica.</span></span>
+      <span data-i18n="footer_copy">&copy; 2026 Jagodina</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span id="toastText">Demo prikaz – stranica je u izradi</span>
+  </div>
+
+</body>
+</html>
